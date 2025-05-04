@@ -1,13 +1,8 @@
-**In Progress**
-
-***
-
 # Overview
 ## Introduction
-These instructions will assist new users by showing how to create a new document in Adobe Photoshop. This page will specifically use the Windows desktop application of Photoshop rather than the mobile
-or Mac versions.
+These instructions will assist new users by showing how to create a new document in Adobe Photoshop. This page will specifically use the Windows desktop application of Photoshop rather than the mobile or Mac versions.
 
-## Detailed Overview
+## About Photoshop
 Adobe Photoshop is a paid-subscription, raster graphics editing software that allows users to create and
 adjust images. Users can use the program's various features to edit images. 
 
@@ -41,4 +36,10 @@ Users will need the following materials before proceeding with the instructions:
 ## Result
 The user will now have a Photoshop document opened.
 
+![Photoshop default document opened](https://github.com/nili1/portfolio/blob/main/images/photoshop_default_document.png)
+
 # Reference
+
+## Summary
+
+These instructions will have taught users, particularly new ones, how to open a document in Adobe Photoshop.

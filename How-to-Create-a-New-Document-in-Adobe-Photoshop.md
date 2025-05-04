@@ -1,3 +1,7 @@
+**In Progress**
+
+***
+
 # Overview
 ## Summary
 These instructions will assist new users by showing how to create a new document in Adobe Photoshop. This page will specifically use the Windows desktop application of Photoshop rather than the mobile

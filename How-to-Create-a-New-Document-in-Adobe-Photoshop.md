@@ -23,6 +23,15 @@ Users will need the following materials before proceeding with the instructions:
 | **Computer** | Must meet the [system requirements](https://helpx.adobe.com/photoshop/system-requirements.html) for Photoshop and has the application installed |
 
 ## Steps
-1. 
+1. Open the **Adobe Photoshop** application
+
+![Adobe Photoshop Desktop Icon](https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Adobe_Photoshop_CC_icon.svg/250px-Adobe_Photoshop_CC_icon.svg.png)
+
+2. Select "**New File**" in the upper-left corner under the Photoshop logo
+
+3. Choose a document size preset or manually type in the presets on the right of the pop-up window 
+
+## Result
+The user will now have a Photoshop document opened.
 
 # Reference

@@ -9,7 +9,9 @@ adjust images. Users can use various features in the program to edit images.
 Photoshop can be used for a variety of tasks, such as creating YouTube thumbnails, editing photos to be more presentable, or creating
 digital artworks.
 
-# Prerequisites 
+# Task 
+
+## Prerequisites 
 Users will need the following materials before proceeding with the instructions:
 | Requirements | Description |
 | ------------- | ------------- |
@@ -17,7 +19,7 @@ Users will need the following materials before proceeding with the instructions:
 | [Adobe Photoshop](https://helpx.adobe.com/photoshop/getstarted) |
 | Computer  | Must meet the [system requirements](https://helpx.adobe.com/photoshop/system-requirements.html) for Photoshop and has the application installed |
 
-# Steps
+## Steps
 1. 
 
 # Reference

@@ -25,6 +25,8 @@ Users will need the following materials before proceeding with the instructions:
 
 ![Adobe Photoshop Desktop Icon](https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Adobe_Photoshop_CC_icon.svg/250px-Adobe_Photoshop_CC_icon.svg.png)
 
+_Adobe Photoshop application icon_
+
 2. Select "**New File**" in the upper-left corner under the Photoshop logo
 
 ![New File location in Photoshop](https://github.com/nili1/portfolio/blob/main/images/Screenshot%202025-05-04%20101933.png)

@@ -6,9 +6,11 @@
 ## Introduction
 These instructions will assist new users by showing how to create a new document in Adobe Photoshop. This page will specifically use the Windows desktop application of Photoshop rather than the mobile
 or Mac versions.
+
 ## Detailed Overview
 Adobe Photoshop is a paid-subscription, raster graphics editing software that allows users to create and
 adjust images. Users can use various features in the program to edit images. 
+
 ## Use Cases
 Photoshop can be used for a variety of tasks, such as creating YouTube thumbnails, editing photos to be more presentable, or creating
 digital artworks.
@@ -17,6 +19,7 @@ digital artworks.
 
 ## Prerequisites 
 Users will need the following materials before proceeding with the instructions:
+
 | Requirements | Description |
 | ------------- | ------------- |
 | **[Adobe Photoshop](https://www.adobe.com/products/photoshop.html)** | Must have an [Adobe Subscription](https://www.adobe.com/creativecloud/plans.html) or 7-day free trial |
@@ -29,7 +32,11 @@ Users will need the following materials before proceeding with the instructions:
 
 2. Select "**New File**" in the upper-left corner under the Photoshop logo
 
-3. Choose a document size preset or manually type in the presets on the right of the pop-up window 
+![New File location in Photoshop](https://github.com/nili1/portfolio/blob/main/images/Screenshot%202025-05-04%20101933.png)
+
+3. Choose a document size preset or manually type in custom document details on the right of the pop-up window 
+
+![Photoshop document size pop-up window](https://github.com/nili1/portfolio/blob/main/images/Screenshot%202025-05-04%20101159.png)
 
 ## Result
 The user will now have a Photoshop document opened.

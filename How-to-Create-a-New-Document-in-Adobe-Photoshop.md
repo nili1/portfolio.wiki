@@ -19,9 +19,8 @@ digital artworks.
 Users will need the following materials before proceeding with the instructions:
 | Requirements | Description |
 | ------------- | ------------- |
-| [Adobe Subscription](https://www.adobe.com/creativecloud/plans.html) |
-| [Adobe Photoshop](https://helpx.adobe.com/photoshop/getstarted) |
-| Computer  | Must meet the [system requirements](https://helpx.adobe.com/photoshop/system-requirements.html) for Photoshop and has the application installed |
+| **[Adobe Photoshop](https://www.adobe.com/products/photoshop.html)** | Must have an [Adobe Subscription](https://www.adobe.com/creativecloud/plans.html) or 7-day free trial |
+| **Computer** | Must meet the [system requirements](https://helpx.adobe.com/photoshop/system-requirements.html) for Photoshop and has the application installed |
 
 ## Steps
 1. 

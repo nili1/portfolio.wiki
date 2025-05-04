@@ -12,7 +12,7 @@ Adobe Photoshop is a paid-subscription, raster graphics editing software that al
 adjust images. Users can use the program's various features to edit images. 
 
 ## Use Cases
-Photoshop can be used for a variety of tasks, such as creating YouTube thumbnails, editing photos to be more presentable, or creating
+Photoshop can be used for a variety of tasks, such as creating eye-catching YouTube thumbnails, editing photos to be more presentable, or creating
 digital artworks.
 
 # Task 

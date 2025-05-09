@@ -1,6 +1,6 @@
 # Overview
 ## Introduction
-These instructions will assist new users by showing how to create a new document in Adobe Photoshop. This guide will specifically use the Windows desktop application of Adobe Photoshop 2025 rather than the mobile or Mac versions.
+These instructions will assist new users by showing how to create a new document in Adobe Photoshop. This tutorial will specifically use the Windows desktop application of Adobe Photoshop 2025 rather than the mobile or Mac versions.
 
 ## About Photoshop
 Adobe Photoshop is a paid-subscription, raster graphics editing software that allows users to create and
@@ -44,4 +44,4 @@ The user will now have a Photoshop document opened.
 
 ## Summary
 
-These instructions will have taught users, particularly new ones, how to open a document in Adobe Photoshop.
+This tutorial has taught users, particularly new ones, how to open a new document in Adobe Photoshop.
